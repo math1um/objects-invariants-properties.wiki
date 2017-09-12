@@ -15,3 +15,4 @@ $ make dist
   * Release title: Version YYYY-MM-DD
   * Description: add the list of changes as an unordered list. List any bug fixes, the main new graphs, the main new invariants, and the main new properties. You can bundle the new graphs, invariants, and properties under the same bullet point respectively.
   * Add the `objects-invariants-properties.zip` file from the dist folder in the binaries section.
+* Finally you have to provide the correct URL for the website. Update the variable `latestrelease` in [_config.yml](https://github.com/math1um/objects-invariants-properties/blob/gh-pages/_config.yml)
