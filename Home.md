@@ -1,1 +1,1 @@
-Welcome to the objects-invariants-properties wiki!
+* [[Creating a release|Creating a release]]
